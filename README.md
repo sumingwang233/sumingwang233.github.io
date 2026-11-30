@@ -1,6 +1,6 @@
 # 王鑫 · Xin Wang
 
-心理学研究与软件原型的双语个人主页：[sumingwang233.github.io](https://sumingwang233.github.io/)。采用首页概览、独立详情页与文字简历，中文默认，英文入口 `/en/`。
+心理学研究与软件原型的双语个人主页：[sumindlab.com](https://sumindlab.com/)。采用首页概览、独立详情页与文字简历，中文默认，英文入口 `/en/`。
 
 基于 [HugoBlox Academic-CV](https://github.com/HugoBlox/hugo-theme-academic-cv/tree/2b8d5ba3bd74cae07e4046f8cf888906a525aabd)，模板固定于 `2b8d5ba`，模块由 `go.mod` / `go.sum` 锁定。书页纹理、本人摄影、Noto 字体和绿色点缀通过 Hugo 主题覆盖实现。保留原 AcadHomepage 与 HugoBlox 的 MIT 授权；字体附 SIL OFL，照片及个人作品不因代码许可证而转授版权。
 
