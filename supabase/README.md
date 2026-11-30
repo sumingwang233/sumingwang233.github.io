@@ -6,7 +6,7 @@ GitHub Pages 提供网页；Supabase Auth 保存邮箱账户，PostgreSQL 保存
 
 1. 在 SQL Editor 完整运行 `migrations/202610050001_blog.sql` **一次**，创建本站的新表、函数与策略，不修改已有 Auth 用户。
 2. 开启邮箱登录与 **Confirm Email**，将创建/重置密码的最小长度设置为 **12**。
-3. URL Configuration 的 Site URL 为 `https://sumingwang233.github.io/`；Redirect URLs 添加 `https://sumingwang233.github.io/account/` 与 `https://sumingwang233.github.io/en/account/`。本地联调可另加实际使用的 `http://127.0.0.1:4000/account/` 和 `http://127.0.0.1:4000/en/account/`，不用任意公网通配地址。
+3. 在 URL Configuration 的 Redirect URLs 添加 `https://sumindlab.com/account/` 和 `https://sumindlab.com/en/account/`。迁移时保留旧域名上对应的两条回跳地址，待新域名的 HTTPS 可用后，把 Site URL 更新为 `https://sumindlab.com/`。本地联调可另加实际使用的 `http://127.0.0.1:4000/account/` 和 `http://127.0.0.1:4000/en/account/`。
 4. 配置自定义 SMTP。QQ 邮箱的 Sender email address 和 Username 都填站主 QQ 邮箱，Host 为 `smtp.qq.com`，Port 为 `465`，Password 填邮箱生成的 **SMTP 授权码**，最低间隔保留 60 秒。凭据只填 Supabase 控制台；默认邮件服务只能发给项目团队成员。
 5. 将 `emails/confirm.html`、`emails/recovery.html` 分别复制到 Confirm signup、Reset password 邮件模板。同时提供链接与验证码，跨设备打开邮件时可在网页输入验证码。
 6. 站主本人在 `/account/` 用公开邮箱注册并验证，再在 SQL Editor 运行 `admin-bootstrap.sql`。只对**已验证**的 `sumingwang@qq.com` 授权。密码由本人输入，不要关闭邮件确认来绕过此步骤。
